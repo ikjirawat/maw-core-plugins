@@ -1,5 +1,5 @@
-import type { InvokeContext, InvokeResult } from "../../../plugin/types";
-import { parseFlags } from "../../../cli/parse-args";
+import type { InvokeContext, InvokeResult } from "maw-js/plugin/types";
+import { parseFlags } from "maw-js/cli/parse-args";
 
 export const command = {
   name: "wake",
@@ -8,10 +8,10 @@ export const command = {
 
 export default async function handler(ctx: InvokeContext): Promise<InvokeResult> {
   // Dynamic imports — clean, one await, mockable
-  const { cmdWake } = await import("../../wake");
-  const { cmdWakeAll } = await import("../../fleet");
-  const { parseWakeTarget, ensureCloned } = await import("../../wake-target");
-  const { fetchGitHubPrompt } = await import("../../wake-resolve");
+  const { cmdWake } = await import("maw-js/commands/shared/wake");
+  const { cmdWakeAll } = await import("maw-js/commands/shared/fleet");
+  const { parseWakeTarget, ensureCloned } = await import("maw-js/commands/shared/wake-target");
+  const { fetchGitHubPrompt } = await import("maw-js/commands/shared/wake-resolve");
 
   const logs: string[] = [];
   const origLog = console.log;

@@ -1,5 +1,5 @@
-import type { InvokeContext, InvokeResult } from "../../../plugin/types";
-import { cmdSleepOne } from "../../sleep";
+import type { InvokeContext, InvokeResult } from "maw-js/plugin/types";
+import { cmdSleepOne } from "maw-js/lib/sleep";
 
 export const command = {
   name: ["sleep"],

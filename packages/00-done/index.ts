@@ -1,5 +1,5 @@
-import type { InvokeContext, InvokeResult } from "../../../plugin/types";
-import { cmdDone } from "../../done";
+import type { InvokeContext, InvokeResult } from "maw-js/plugin/types";
+import { cmdDone } from "maw-js/commands/shared/done";
 
 export const command = {
   name: ["done", "finish"],
